@@ -1,0 +1,54 @@
+skill,category,aliases,learning_topic
+python,Programming,python3|py,Python fundamentals and OOP
+java,Programming,core java,Java basics and OOP
+c++,Programming,cpp,C++ fundamentals
+c#,Programming,csharp|c sharp,C# fundamentals
+.net,Programming,dotnet|asp.net,.NET fundamentals
+javascript,Programming,js|node.js|nodejs,JavaScript essentials
+r programming,Programming,r language|rstudio,R for data analysis
+sql,Databases,mysql|t-sql|pl/sql,SQL joins and aggregations and window functions
+postgresql,Databases,postgres,PostgreSQL basics
+mongodb,Databases,mongo|nosql,MongoDB basics
+sqlite,Databases,,SQLite with Python
+excel,Data,microsoft excel|ms excel|advanced excel,Excel formulas and pivot tables
+pandas,Data,,Data wrangling with Pandas
+numpy,Data,,Numerical computing with NumPy
+statistics,Data,statistical analysis|hypothesis testing,Descriptive and inferential statistics
+data visualization,Data,data visualisation|dashboards,Data visualization principles
+matplotlib,Data,seaborn,Plotting with Matplotlib
+plotly,Data,,Interactive charts with Plotly
+power bi,Data,powerbi,Power BI dashboards and DAX
+tableau,Data,,Tableau dashboards
+feature engineering,ML,feature selection,Feature engineering techniques
+machine learning,ML,ml|supervised learning|predictive modeling|predictive modelling,Core ML algorithms and model evaluation
+scikit-learn,ML,sklearn|scikit learn,Scikit-learn pipelines
+deep learning,ML,neural networks|neural network|ann,Neural network fundamentals
+tensorflow,ML,keras,TensorFlow and Keras
+pytorch,ML,torch,PyTorch fundamentals
+nlp,ML,natural language processing|text mining,NLP fundamentals
+nltk,ML,,Text processing with NLTK
+spacy,ML,,spaCy pipelines and NER
+transformers,ML,bert|gpt|attention mechanism,Transformer architecture
+hugging face,ML,huggingface|hf transformers,Hugging Face model hub and pipelines
+llm,ML,llms|large language model|large language models|langchain|prompt engineering,LLM application basics
+rag,ML,retrieval augmented generation|retrieval-augmented generation|vector database|faiss,Retrieval-augmented generation
+opencv,Computer Vision,cv2,Image processing with OpenCV
+cnn,Computer Vision,convolutional neural network|convolutional neural networks,Convolutional neural networks
+yolo,Computer Vision,yolov5|yolov8|object detection,Object detection with YOLO
+docker,Cloud and DevOps,containers|containerization,Docker fundamentals
+kubernetes,Cloud and DevOps,k8s,Kubernetes basics
+aws,Cloud and DevOps,amazon web services|ec2|s3|sagemaker,AWS core services
+azure,Cloud and DevOps,microsoft azure,Azure core services
+gcp,Cloud and DevOps,google cloud|google cloud platform|vertex ai,GCP core services
+cloud deployment,Cloud and DevOps,deploy on cloud|cloud hosting|model deployment,Deploying apps and models to the cloud
+mlflow,Cloud and DevOps,experiment tracking|mlops,Experiment tracking with MLflow
+ci/cd,Cloud and DevOps,github actions|jenkins|cicd,CI/CD pipelines
+fastapi,Backend,fast api,Building APIs with FastAPI
+flask,Backend,,Flask web apps
+django,Backend,,Django web framework
+rest api,Backend,api|apis|restful|rest apis,Designing and consuming REST APIs
+git,Tools,version control,Git workflow
+github,Tools,gitlab,GitHub collaboration
+linux,Tools,bash|shell scripting,Linux command line
+streamlit,Tools,,Streamlit dashboards
+jupyter,Tools,jupyter notebook|google colab|colab,Jupyter notebooks

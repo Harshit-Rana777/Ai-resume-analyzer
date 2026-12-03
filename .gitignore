@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+reports/*
+!reports/.gitkeep
+sample_resumes/*.pdf
+sample_resumes/*.docx
+.DS_Store
