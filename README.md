@@ -1,3 +1,6 @@
+https://ai-resume-analyzer-42hqsugmdsqrptwznejqfy.streamlit.app/
+<img width="1470" height="956" alt="Screenshot 2026-12-03 at 5 09 47 PM" src="https://github.com/user-attachments/assets/74c797e5-6daa-41b5-aa99-618159d97bfc" />
+
 # AI Resume Analyzer and Job Recommendation System
 
 An NLP-based Streamlit app that helps students see how well their resume matches job roles.
